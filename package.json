@@ -1,0 +1,31 @@
+{
+  "name": "playwright-ecommerce-testing",
+  "version": "1.0.0",
+  "description": "Playwright E2E automation testing project for SauceDemo e-commerce website",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:chrome": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:login": "npx playwright test tests/login.spec.js",
+    "test:cart": "npx playwright test tests/cart.spec.js",
+    "test:checkout": "npx playwright test tests/checkout.spec.js",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report",
+    "codegen": "npx playwright codegen https://www.saucedemo.com"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "e2e",
+    "saucedemo"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
