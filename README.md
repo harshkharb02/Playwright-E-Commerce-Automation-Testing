@@ -1,5 +1,7 @@
 # Playwright E-Commerce Automation Testing
 
+[![Playwright Tests](https://github.com/harshkharb02/Playwright-E-Commerce-Automation-Testing/actions/workflows/playwright.yml/badge.svg)](https://github.com/harshkharb02/Playwright-E-Commerce-Automation-Testing/actions/workflows/playwright.yml)
+
 A production-quality end-to-end automation testing project built with **Playwright** and **JavaScript**, covering real-world e-commerce workflows on the [SauceDemo](https://www.saucedemo.com/) website.
 
 ---
@@ -248,11 +250,26 @@ Example screenshot filenames:
 
 ---
 
+## Live CI/CD and Reports
+
+This project runs automatically on GitHub Actions whenever you push to `main` or open a pull request.
+
+**After you push these workflow files:**
+
+1. Push to GitHub: `git push origin main`
+2. In your repo on GitHub, go to **Settings → Pages** and set **Source** to **GitHub Actions** (if not already enabled).
+3. After the first successful run on `main`, the latest HTML report is published at:
+   `https://harshkharb02.github.io/Playwright-E-Commerce-Automation-Testing/`
+4. Download reports from any run via **Actions → Playwright Tests → Artifacts**.
+
+The site under test ([SauceDemo](https://www.saucedemo.com/)) is already live on the public internet; this repo automates and publishes test results against it.
+
+---
+
 ## Future Improvements
 
 - Add API-level test setup to seed cart items without UI interactions
 - Add data-driven tests using CSV or JSON test data files
-- Integrate with GitHub Actions CI/CD pipeline
 - Add accessibility testing with `@axe-core/playwright`
 - Add visual regression testing with `pixelmatch`
 - Add Allure reporting for richer dashboards
